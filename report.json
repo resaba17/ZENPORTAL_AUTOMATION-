@@ -1,0 +1,143 @@
+[
+{
+  "elements": [
+    {
+      "keyword": "Scenario",
+      "location": "features/login.feature:2",
+      "name": "Successful Login",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/login.feature:3",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:5"
+          },
+          "name": "User launches Zen Portal",
+          "result": {
+            "duration": 4.275921106338501,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/login.feature:4",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:12"
+          },
+          "name": "User enters valid username and password",
+          "result": {
+            "duration": 0.6818585395812988,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:27"
+          },
+          "name": "User clicks login button",
+          "result": {
+            "duration": 0.04176688194274902,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/login.feature:6",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:31"
+          },
+          "name": "User should login successfully",
+          "result": {
+            "duration": 0.0,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/login.feature:8",
+      "name": "Invalid Login",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/login.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:5"
+          },
+          "name": "User launches Zen Portal",
+          "result": {
+            "duration": 7.017390727996826,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/login.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:20"
+          },
+          "name": "User enters invalid username and password",
+          "result": {
+            "duration": 0.19225573539733887,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/login.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:27"
+          },
+          "name": "User clicks login button",
+          "result": {
+            "duration": 0.04489707946777344,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/login.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:35"
+          },
+          "name": "Login should fail",
+          "result": {
+            "duration": 0.0,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "features/login.feature:1",
+  "name": "Zen Portal Login",
+  "status": "passed",
+  "tags": []
+}
+]
